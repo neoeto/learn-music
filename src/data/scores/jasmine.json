@@ -1,0 +1,82 @@
+{
+  "id": "jasmine",
+  "title": "茉莉花",
+  "key": "D",
+  "timeSignature": {
+    "beats": 2,
+    "beatType": 4
+  },
+  "tempo": 80,
+  "difficulty": 2,
+  "measures": [
+    [
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 5, "octave": 1, "duration": 0.5 },
+      { "degree": 6, "octave": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 5, "octave": 1, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 }
+    ],
+    [
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 6, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 2, "octave": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5, "rest": true },
+      { "degree": 2, "octave": 1, "duration": 0.5 },
+      { "degree": 3, "octave": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 5, "octave": 1, "duration": 1.0 },
+      { "degree": 3, "octave": 1, "duration": 0.5 },
+      { "degree": 5, "octave": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 6, "octave": 1, "duration": 0.5 },
+      { "degree": 5, "octave": 1, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 }
+    ],
+    [
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 6, "duration": 0.5 },
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 5, "octave": 1, "duration": 1.0 }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5, "rest": true },
+      { "degree": 5, "octave": 1, "duration": 0.5 },
+      { "degree": 6, "octave": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 3, "octave": 1, "duration": 0.5 },
+      { "degree": 2, "octave": 1, "duration": 1.0 }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "duration": 1.0, "rest": true }
+    ]
+  ],
+  "tips": [
+    "高音要用更稳定的气流，先把高音 5 和高音 6 的音准吹稳。"
+  ]
+}

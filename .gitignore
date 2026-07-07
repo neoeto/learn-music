@@ -1,0 +1,7 @@
+node_modules
+dist
+
+# Editor & tool config
+.opencode/
+.omo/
+.DS_Store

@@ -1,0 +1,55 @@
+{
+  "id": "greensleeves",
+  "title": "绿袖子",
+  "key": "D",
+  "timeSignature": {
+    "beats": 3,
+    "beatType": 4
+  },
+  "tempo": 72,
+  "difficulty": 3,
+  "measures": [
+    [
+      { "degree": 6, "duration": 1.0 },
+      { "degree": 7, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 1.0 }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "duration": 1.0, "rest": true },
+      { "degree": 3, "octave": 1, "duration": 1.0 }
+    ],
+    [
+      { "degree": 2, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 1.0 },
+      { "degree": 7, "duration": 1.0 }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "duration": 2.0, "rest": true }
+    ],
+    [
+      { "degree": 6, "duration": 1.0 },
+      { "degree": 7, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 1.0 }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 1.0 },
+      { "degree": 2, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 1.0 }
+    ],
+    [
+      { "degree": 6, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 1.0 },
+      { "degree": 2, "octave": 1, "duration": 1.0 }
+    ],
+    [
+      { "degree": 2, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 1.0 },
+      { "degree": 7, "duration": 1.0 }
+    ]
+  ],
+  "tips": [
+    "3/4 拍的流动感是哨笛的魅力，节奏要稳，乐句要连贯。"
+  ]
+}

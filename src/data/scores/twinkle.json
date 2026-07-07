@@ -1,0 +1,82 @@
+{
+  "id": "twinkle",
+  "title": "小星星",
+  "key": "D",
+  "timeSignature": {
+    "beats": 2,
+    "beatType": 4
+  },
+  "tempo": 90,
+  "difficulty": 1,
+  "measures": [
+    [
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 }
+    ],
+    [
+      { "degree": 6, "duration": 0.5 },
+      { "degree": 6, "duration": 0.5 },
+      { "degree": 5, "duration": 1 }
+    ],
+    [
+      { "degree": 4, "duration": 0.5 },
+      { "degree": 4, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 }
+    ],
+    [
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 4, "duration": 0.5 },
+      { "degree": 4, "duration": 0.5 }
+    ],
+    [
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 4, "duration": 0.5 },
+      { "degree": 4, "duration": 0.5 }
+    ],
+    [
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 1 }
+    ],
+    [
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 }
+    ],
+    [
+      { "degree": 6, "duration": 0.5 },
+      { "degree": 6, "duration": 0.5 },
+      { "degree": 5, "duration": 1 }
+    ],
+    [
+      { "degree": 4, "duration": 0.5 },
+      { "degree": 4, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 }
+    ],
+    [
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 1, "duration": 1 }
+    ]
+  ],
+  "tips": [
+    "保持每个音清楚均匀，先慢速练习指法转换。"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "liangzhu",
+  "title": "梁祝",
+  "key": "D",
+  "timeSignature": { "beats": 4, "beatType": 4 },
+  "tempo": 66,
+  "difficulty": 3,
+  "measures": [
+    [
+      { "degree": 3, "duration": 1 },
+      { "degree": 5, "duration": 1 },
+      { "degree": 6, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 6, "duration": 1 },
+      { "degree": 5, "duration": 1 },
+      { "degree": 3, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 3, "duration": 1 },
+      { "degree": 2, "duration": 1 },
+      { "degree": 3, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 1.5, "dotted": true },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 6, "duration": 0.5 },
+      { "degree": 5, "duration": 1 }
+    ],
+    [
+      { "degree": 4, "duration": 1 },
+      { "degree": 3, "duration": 1 },
+      { "degree": 2, "duration": 1 },
+      { "degree": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 2, "duration": 2 },
+      { "degree": 3, "duration": 2 }
+    ],
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 6, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 2, "octave": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 2 },
+      { "degree": 2, "octave": 1, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 1 }
+    ]
+  ],
+  "tips": [
+    "中国最著名的小提琴协奏曲主题",
+    "化蝶段落，情感丰富",
+    "附点和连音需要练习，不要急于加速"
+  ]
+}

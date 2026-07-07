@@ -1,0 +1,77 @@
+{
+  "id": "moon-represents-my-heart",
+  "title": "月亮代表我的心",
+  "key": "D",
+  "timeSignature": { "beats": 4, "beatType": 4 },
+  "tempo": 72,
+  "difficulty": 2,
+  "measures": [
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 5, "octave": 1, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 7, "duration": 0.5 }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 1 },
+      { "degree": 5, "duration": 0.5, "rest": true },
+      { "degree": 5, "octave": 1, "duration": 0.5 },
+      { "degree": 6, "octave": 1, "duration": 0.5 },
+      { "degree": 7, "octave": 1, "duration": 0.5 },
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 6, "octave": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 6, "octave": 1, "duration": 1.5, "dotted": true },
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 5, "duration": 1 },
+      { "degree": 3, "duration": 1 }
+    ],
+    [
+      { "degree": 2, "duration": 1 },
+      { "degree": 1, "duration": 1 },
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 1 }
+    ],
+    [
+      { "degree": 1, "duration": 1 },
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 6, "duration": 0.5 }
+    ],
+    [
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 3, "duration": 0.5 },
+      { "degree": 2, "duration": 0.5 },
+      { "degree": 5, "duration": 0.5 },
+      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 7, "duration": 0.5 },
+      { "degree": 6, "duration": 0.5 }
+    ],
+    [
+      { "degree": 7, "octave": 1, "duration": 1 },
+      { "degree": 6, "octave": 1, "duration": 0.5 },
+      { "degree": 5, "octave": 1, "duration": 0.5 },
+      { "degree": 3, "octave": 1, "duration": 1 },
+      { "degree": 2, "octave": 1, "duration": 0.5 },
+      { "degree": 1, "octave": 1, "duration": 0.5 }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 2, "octave": 1, "duration": 1 },
+      { "degree": 3, "octave": 1, "duration": 1 },
+      { "degree": 2, "octave": 1, "duration": 1 }
+    ]
+  ],
+  "tips": [
+    "经典慢歌，注意气息平稳",
+    "附点节奏 5. 3 不要抢拍",
+    "高音区需要稳定气流"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "happy-birthday",
+  "title": "生日快乐",
+  "key": "D",
+  "timeSignature": { "beats": 3, "beatType": 4 },
+  "tempo": 100,
+  "difficulty": 2,
+  "measures": [
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 5, "duration": 1 },
+      { "degree": 6, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 7, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 5, "duration": 1 },
+      { "degree": 6, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 2, "octave": 1, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 5, "duration": 1 },
+      { "degree": 5, "duration": 1 },
+      { "degree": 5, "octave": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 7, "duration": 1 }
+    ],
+    [
+      { "degree": 6, "duration": 1.5, "dotted": true },
+      { "degree": 4, "octave": 1, "duration": 0.5 },
+      { "degree": 3, "octave": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 2, "octave": 1, "duration": 1 },
+      { "degree": 1, "octave": 1, "duration": 1 }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 3 }
+    ]
+  ],
+  "tips": [
+    "最常用的祝福歌曲，学会吹给朋友听",
+    "高音区需要稳定气流",
+    "最后一个音可以渐弱收尾"
+  ]
+}
