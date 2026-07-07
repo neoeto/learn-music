@@ -8,6 +8,7 @@ interface JianpuNoteProps {
   beatWidth: number;
   displayMode: 'solfege' | 'lyrics' | 'none';
   isContinuation: boolean;
+  highlighted?: boolean;
 }
 
 const NOTE_FONT_SIZE = 24;
@@ -52,7 +53,8 @@ function getDisplayText(note: Note, displayMode: 'solfege' | 'lyrics'): string |
   return note.lyric ?? null;
 }
 
-export function JianpuNote({ note, x, y, beatWidth, displayMode, isContinuation }: JianpuNoteProps) {
+export function JianpuNote({ note, x, y, beatWidth, displayMode, isContinuation, highlighted = false }: JianpuNoteProps) {
+  const strokeColor = highlighted ? '#ff4d4f' : DECORATION_STROKE;
   const width = note.duration * beatWidth;
   const centerX = x + width / 2;
   const noteText = note.rest ? '0' : String(note.degree);
@@ -64,22 +66,26 @@ export function JianpuNote({ note, x, y, beatWidth, displayMode, isContinuation 
   const fontSize = displayMode === 'solfege' ? SOLFEGE_FONT_SIZE : LYRIC_FONT_SIZE;
   const textYOffset = displayMode === 'solfege' ? SOLFEGE_Y_OFFSET : LYRIC_Y_OFFSET;
 
+  const noteFontSize = highlighted ? NOTE_FONT_SIZE + 4 : NOTE_FONT_SIZE;
+  const noteFontWeight = highlighted ? 700 : 400;
+
   return (
     <g>
       <text
         x={centerX}
         y={y}
-        fill={DECORATION_STROKE}
+        fill={strokeColor}
         fontFamily="sans-serif"
-        fontSize={NOTE_FONT_SIZE}
+        fontSize={noteFontSize}
+        fontWeight={noteFontWeight}
         dominantBaseline="middle"
         textAnchor="middle"
       >
         {noteText}
       </text>
 
-      {note.octave === 1 && <circle cx={centerX} cy={y - 16} r={3} fill={DECORATION_STROKE} />}
-      {note.octave === -1 && <circle cx={centerX} cy={y + 16} r={3} fill={DECORATION_STROKE} />}
+      {note.octave === 1 && <circle cx={centerX} cy={y - 16} r={3} fill={strokeColor} />}
+      {note.octave === -1 && <circle cx={centerX} cy={y + 16} r={3} fill={strokeColor} />}
 
       {Array.from({ length: reductionLineCount }, (_, index) => {
         const lineY = y + REDUCTION_LINE_Y_OFFSET + index * REDUCTION_LINE_SPACING;
@@ -91,7 +97,7 @@ export function JianpuNote({ note, x, y, beatWidth, displayMode, isContinuation 
             y1={lineY}
             x2={centerX + TEXT_HALF_WIDTH / 2}
             y2={lineY}
-            stroke={DECORATION_STROKE}
+            stroke={strokeColor}
             strokeWidth={1.5}
             strokeLinecap="round"
           />
@@ -108,20 +114,20 @@ export function JianpuNote({ note, x, y, beatWidth, displayMode, isContinuation 
             y1={y}
             x2={lineX + AUGMENTATION_LINE_LENGTH}
             y2={y}
-            stroke={DECORATION_STROKE}
+            stroke={strokeColor}
             strokeWidth={1.5}
             strokeLinecap="round"
           />
         );
       })}
 
-      {note.dotted === true && <circle cx={centerX + TEXT_HALF_WIDTH + 8} cy={y} r={2.5} fill={DECORATION_STROKE} />}
+      {note.dotted === true && <circle cx={centerX + TEXT_HALF_WIDTH + 8} cy={y} r={2.5} fill={strokeColor} />}
 
       {displayText && (
         <text
           x={centerX}
           y={y + textYOffset}
-          fill={DECORATION_STROKE}
+          fill={strokeColor}
           fontFamily="sans-serif"
           fontSize={fontSize}
           dominantBaseline="middle"
@@ -135,7 +141,7 @@ export function JianpuNote({ note, x, y, beatWidth, displayMode, isContinuation 
         <text
           x={centerX}
           y={y + LYRIC2_Y_OFFSET}
-          fill={DECORATION_STROKE}
+          fill={strokeColor}
           fontFamily="sans-serif"
           fontSize={LYRIC2_FONT_SIZE}
           dominantBaseline="middle"

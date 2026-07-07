@@ -9,19 +9,36 @@ interface JianpuMeasureProps {
   height: number;
   totalBeats: number;
   displayMode: 'solfege' | 'lyrics' | 'none';
+  activeGlobalIndex: number;
+  measureNoteOffset: number;
 }
 
 const MEASURE_STROKE = '#333';
 const BEAT_WIDTH = 58;
 const ARC_HEIGHT = 8;
 
-export function JianpuMeasure({ measure, x, y, height, totalBeats, displayMode }: JianpuMeasureProps) {
+export function JianpuMeasure({ measure, x, y, height, totalBeats, displayMode, activeGlobalIndex, measureNoteOffset }: JianpuMeasureProps) {
   const beatWidth = BEAT_WIDTH;
   const measureEndX = x + totalBeats * beatWidth;
   let noteX = x;
 
   const notePositions: { centerX: number; noteY: number }[] = [];
   const noteY = y + height / 2;
+
+  // Determine which local indices are highlighted due to active note + ties
+  const highlightedLocalIndices = new Set<number>();
+  if (activeGlobalIndex >= 0) {
+    for (let idx = 0; idx < measure.notes.length; idx++) {
+      if (measureNoteOffset + idx === activeGlobalIndex) {
+        highlightedLocalIndices.add(idx);
+        // Also highlight tied continuations (tied flag is on the source note)
+        for (let t = idx + 1; t < measure.notes.length && measure.notes[t - 1].tied; t++) {
+          highlightedLocalIndices.add(t);
+        }
+        break;
+      }
+    }
+  }
 
   const notes = measure.notes.map((note, index) => {
     const currentX = noteX;
@@ -31,6 +48,7 @@ export function JianpuMeasure({ measure, x, y, height, totalBeats, displayMode }
 
     const prevNote = index > 0 ? measure.notes[index - 1] : null;
     const isContinuation = prevNote?.tied === true;
+    const isHighlighted = highlightedLocalIndices.has(index);
 
     return (
       <JianpuNote
@@ -41,6 +59,7 @@ export function JianpuMeasure({ measure, x, y, height, totalBeats, displayMode }
         beatWidth={beatWidth}
         displayMode={displayMode}
         isContinuation={isContinuation}
+        highlighted={isHighlighted}
       />
     );
   });

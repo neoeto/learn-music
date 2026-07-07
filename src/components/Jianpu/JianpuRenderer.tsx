@@ -4,6 +4,7 @@ import { JianpuMeasure } from './JianpuMeasure';
 interface JianpuRendererProps {
   score: JianpuScore;
   displayMode: 'solfege' | 'lyrics' | 'none';
+  activeNoteIndex: number;
 }
 
 const BEAT_WIDTH = 58;
@@ -27,7 +28,7 @@ function getMeasureHeight(score: JianpuScore, displayMode: 'solfege' | 'lyrics' 
   return hasLyric2 ? MEASURE_HEIGHT_TWO_ROW : MEASURE_HEIGHT_WITH_TEXT;
 }
 
-export function JianpuRenderer({ score, displayMode }: JianpuRendererProps) {
+export function JianpuRenderer({ score, displayMode, activeNoteIndex }: JianpuRendererProps) {
   const totalBeats = score.timeSignature.beats;
   const measureWidth = totalBeats * BEAT_WIDTH;
   const measureHeight = getMeasureHeight(score, displayMode);
@@ -35,6 +36,14 @@ export function JianpuRenderer({ score, displayMode }: JianpuRendererProps) {
   const lineCount = Math.max(1, Math.ceil(score.measures.length / MEASURES_PER_LINE));
   const svgHeight = lineCount * lineHeight + PADDING;
   const svgWidth = MEASURES_PER_LINE * measureWidth + PADDING;
+
+  // Pre-compute the starting global note index for each measure
+  const measureOffsets: number[] = [];
+  let offset = 0;
+  for (const measure of score.measures) {
+    measureOffsets.push(offset);
+    offset += measure.notes.length;
+  }
 
   return (
     <svg width="100%" height={svgHeight} viewBox={`0 0 ${svgWidth} ${svgHeight}`} role="img" aria-label={score.title} style={{ display: 'block' }}>
@@ -53,6 +62,8 @@ export function JianpuRenderer({ score, displayMode }: JianpuRendererProps) {
             height={measureHeight}
             totalBeats={totalBeats}
             displayMode={displayMode}
+            activeGlobalIndex={activeNoteIndex}
+            measureNoteOffset={measureOffsets[index]}
           />
         );
       })}
