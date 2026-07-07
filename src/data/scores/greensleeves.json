@@ -10,43 +10,43 @@
   "difficulty": 3,
   "measures": [
     [
-      { "degree": 6, "duration": 1.0 },
-      { "degree": 7, "duration": 1.0 },
-      { "degree": 1, "octave": 1, "duration": 1.0 }
+      { "degree": 6, "duration": 1.0, "lyric": "A" },
+      { "degree": 7, "duration": 1.0, "lyric": "las" },
+      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "my" }
     ],
     [
-      { "degree": 3, "octave": 1, "duration": 1.0 },
+      { "degree": 3, "octave": 1, "duration": 1.0, "lyric": "love" },
       { "degree": 1, "duration": 1.0, "rest": true },
-      { "degree": 3, "octave": 1, "duration": 1.0 }
+      { "degree": 3, "octave": 1, "duration": 1.0, "lyric": "you" }
     ],
     [
-      { "degree": 2, "octave": 1, "duration": 1.0 },
-      { "degree": 1, "octave": 1, "duration": 1.0 },
-      { "degree": 7, "duration": 1.0 }
+      { "degree": 2, "octave": 1, "duration": 1.0, "lyric": "do" },
+      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "me" },
+      { "degree": 7, "duration": 1.0, "lyric": "wrong" }
     ],
     [
-      { "degree": 1, "octave": 1, "duration": 1.0 },
+      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "to" },
       { "degree": 1, "duration": 2.0, "rest": true }
     ],
     [
-      { "degree": 6, "duration": 1.0 },
-      { "degree": 7, "duration": 1.0 },
-      { "degree": 1, "octave": 1, "duration": 1.0 }
+      { "degree": 6, "duration": 1.0, "lyric": "cast" },
+      { "degree": 7, "duration": 1.0, "lyric": "me" },
+      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "off" }
     ],
     [
-      { "degree": 3, "octave": 1, "duration": 1.0 },
-      { "degree": 2, "octave": 1, "duration": 1.0 },
-      { "degree": 1, "octave": 1, "duration": 1.0 }
+      { "degree": 3, "octave": 1, "duration": 1.0, "lyric": "dis" },
+      { "degree": 2, "octave": 1, "duration": 1.0, "lyric": "cour" },
+      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "te" }
     ],
     [
-      { "degree": 6, "duration": 1.0 },
-      { "degree": 1, "octave": 1, "duration": 1.0 },
-      { "degree": 2, "octave": 1, "duration": 1.0 }
+      { "degree": 6, "duration": 1.0, "lyric": "ous" },
+      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "ly" },
+      { "degree": 2, "octave": 1, "duration": 1.0, "lyric": "to" }
     ],
     [
-      { "degree": 2, "octave": 1, "duration": 1.0 },
-      { "degree": 1, "octave": 1, "duration": 1.0 },
-      { "degree": 7, "duration": 1.0 }
+      { "degree": 2, "octave": 1, "duration": 1.0, "lyric": "cast" },
+      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "me" },
+      { "degree": 7, "duration": 1.0, "lyric": "off" }
     ]
   ],
   "tips": [

@@ -42,6 +42,10 @@ export interface Note {
   rest?: boolean;
   /** Optional accidental applied to the note. */
   accidental?: Accidental;
+  /** Optional first-line lyric (per-note, one syllable/character). */
+  lyric?: string;
+  /** Optional second-line lyric (for multi-voice scores). */
+  lyric2?: string;
 }
 
 /**

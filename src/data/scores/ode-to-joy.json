@@ -10,51 +10,51 @@
   "difficulty": 1,
   "measures": [
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 4, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 3, "duration": 1, "lyric": "欢" },
+      { "degree": 3, "duration": 1, "lyric": "乐" },
+      { "degree": 4, "duration": 1, "lyric": "女" },
+      { "degree": 5, "duration": 1, "lyric": "神" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 4, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 2, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "圣" },
+      { "degree": 4, "duration": 1, "lyric": "洁" },
+      { "degree": 3, "duration": 1, "lyric": "美" },
+      { "degree": 2, "duration": 1, "lyric": "丽" }
     ],
     [
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 3, "duration": 1 }
+      { "degree": 1, "duration": 1, "lyric": "灿" },
+      { "degree": 1, "duration": 1, "lyric": "烂" },
+      { "degree": 2, "duration": 1, "lyric": "光" },
+      { "degree": 3, "duration": 1, "lyric": "芒" }
     ],
     [
-      { "degree": 3, "duration": 1.5, "dotted": true },
-      { "degree": 2, "duration": 0.5 },
-      { "degree": 2, "duration": 1 },
+      { "degree": 3, "duration": 1.5, "dotted": true, "lyric": "照" },
+      { "degree": 2, "duration": 0.5, "lyric": "大" },
+      { "degree": 2, "duration": 1, "lyric": "地" },
       { "degree": 1, "duration": 1, "rest": true }
     ],
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 4, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 3, "duration": 1, "lyric": "我" },
+      { "degree": 3, "duration": 1, "lyric": "们" },
+      { "degree": 4, "duration": 1, "lyric": "怀" },
+      { "degree": 5, "duration": 1, "lyric": "着" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 4, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 2, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "火" },
+      { "degree": 4, "duration": 1, "lyric": "一" },
+      { "degree": 3, "duration": 1, "lyric": "样" },
+      { "degree": 2, "duration": 1, "lyric": "的" }
     ],
     [
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 3, "duration": 1 }
+      { "degree": 1, "duration": 1, "lyric": "热" },
+      { "degree": 1, "duration": 1, "lyric": "情" },
+      { "degree": 2, "duration": 1, "lyric": "来" },
+      { "degree": 3, "duration": 1, "lyric": "到" }
     ],
     [
-      { "degree": 2, "duration": 1.5, "dotted": true },
-      { "degree": 1, "duration": 0.5 },
-      { "degree": 1, "duration": 1 },
+      { "degree": 2, "duration": 1.5, "dotted": true, "lyric": "你" },
+      { "degree": 1, "duration": 0.5, "lyric": "的" },
+      { "degree": 1, "duration": 1, "lyric": "圣" },
       { "degree": 1, "duration": 1, "rest": true }
     ]
   ],

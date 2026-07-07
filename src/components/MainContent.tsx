@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import type { JianpuScore } from '../types/jianpu';
 import { JianpuRenderer } from './Jianpu';
 import { ScoreHeader } from './ScoreHeader';
@@ -7,19 +8,51 @@ interface MainContentProps {
   score: JianpuScore;
 }
 
+type DisplayMode = 'solfege' | 'lyrics' | 'none';
+
+const MODE_LABELS: Record<DisplayMode, string> = {
+  solfege: '唱名',
+  lyrics: '歌词',
+  none: '隐藏',
+};
+
 export function MainContent({ score }: MainContentProps) {
+  const [displayMode, setDisplayMode] = useState<DisplayMode>('none');
+
   return (
     <main
       style={{
         flex: 1,
-        padding: 32,
+        padding: 16,
         overflowY: 'auto',
         backgroundColor: '#fafafa',
       }}
     >
-      <div style={{ maxWidth: 920, margin: '0 auto', backgroundColor: '#fff', borderRadius: 12, padding: 28 }}>
-        <ScoreHeader score={score} />
-        <JianpuRenderer score={score} />
+      <div style={{ backgroundColor: '#fff', borderRadius: 12, padding: 16 }}>
+        <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between' }}>
+          <ScoreHeader score={score} />
+          <div style={{ display: 'flex', gap: 0, borderRadius: 8, border: '1px solid #ddd', overflow: 'hidden', flexShrink: 0, marginTop: 4 }}>
+            {(Object.keys(MODE_LABELS) as DisplayMode[]).map((mode) => (
+              <button
+                key={mode}
+                onClick={() => setDisplayMode(mode)}
+                style={{
+                  padding: '6px 14px',
+                  border: 'none',
+                  borderLeft: mode !== 'solfege' ? '1px solid #ddd' : 'none',
+                  backgroundColor: displayMode === mode ? '#222' : '#fff',
+                  color: displayMode === mode ? '#fff' : '#555',
+                  fontSize: 13,
+                  cursor: 'pointer',
+                  transition: 'all 0.15s',
+                }}
+              >
+                {MODE_LABELS[mode]}
+              </button>
+            ))}
+          </div>
+        </div>
+        <JianpuRenderer score={score} displayMode={displayMode} />
         <Tips tips={score.tips} />
       </div>
     </main>

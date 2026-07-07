@@ -10,70 +10,72 @@
   "difficulty": 1,
   "measures": [
     [
-      { "degree": 1, "duration": 0.5 },
-      { "degree": 1, "duration": 0.5 },
-      { "degree": 5, "duration": 0.5 },
+      { "degree": 1, "duration": 0.5, "lyric": "一" },
+      { "degree": 1, "duration": 0.5, "lyric": "闪" },
+      { "degree": 5, "duration": 0.5, "lyric": "一" },
+      { "degree": 5, "duration": 0.5, "lyric": "闪" }
+    ],
+    [
+      { "degree": 6, "duration": 0.5, "lyric": "亮" },
+      { "degree": 6, "duration": 0.5, "lyric": "晶" },
+      { "degree": 5, "duration": 0.5, "lyric": "晶", "tied": true },
       { "degree": 5, "duration": 0.5 }
     ],
     [
-      { "degree": 6, "duration": 0.5 },
-      { "degree": 6, "duration": 0.5 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 4, "duration": 0.5, "lyric": "满" },
+      { "degree": 4, "duration": 0.5, "lyric": "天" },
+      { "degree": 3, "duration": 0.5, "lyric": "都" },
+      { "degree": 3, "duration": 0.5, "lyric": "是" }
     ],
     [
-      { "degree": 4, "duration": 0.5 },
-      { "degree": 4, "duration": 0.5 },
-      { "degree": 3, "duration": 0.5 },
-      { "degree": 3, "duration": 0.5 }
+      { "degree": 2, "duration": 0.5, "lyric": "小" },
+      { "degree": 2, "duration": 0.5, "lyric": "星" },
+      { "degree": 1, "duration": 0.5, "lyric": "星", "tied": true },
+      { "degree": 1, "duration": 0.5 }
     ],
     [
-      { "degree": 2, "duration": 0.5 },
-      { "degree": 2, "duration": 0.5 },
-      { "degree": 1, "duration": 1 }
+      { "degree": 5, "duration": 0.5, "lyric": "挂" },
+      { "degree": 5, "duration": 0.5, "lyric": "在" },
+      { "degree": 4, "duration": 0.5, "lyric": "天" },
+      { "degree": 4, "duration": 0.5, "lyric": "空" }
     ],
     [
-      { "degree": 5, "duration": 0.5 },
-      { "degree": 5, "duration": 0.5 },
-      { "degree": 4, "duration": 0.5 },
-      { "degree": 4, "duration": 0.5 }
+      { "degree": 3, "duration": 0.5, "lyric": "放" },
+      { "degree": 3, "duration": 0.5, "lyric": "光" },
+      { "degree": 2, "duration": 1, "lyric": "明" }
     ],
     [
-      { "degree": 3, "duration": 0.5 },
-      { "degree": 3, "duration": 0.5 },
-      { "degree": 2, "duration": 1 }
+      { "degree": 5, "duration": 0.5, "lyric": "好" },
+      { "degree": 5, "duration": 0.5, "lyric": "像" },
+      { "degree": 4, "duration": 0.5, "lyric": "许" },
+      { "degree": 4, "duration": 0.5, "lyric": "多" }
     ],
     [
-      { "degree": 5, "duration": 0.5 },
-      { "degree": 5, "duration": 0.5 },
-      { "degree": 4, "duration": 0.5 },
-      { "degree": 4, "duration": 0.5 }
+      { "degree": 3, "duration": 0.5, "lyric": "小" },
+      { "degree": 3, "duration": 0.5, "lyric": "星" },
+      { "degree": 2, "duration": 1, "lyric": "星" }
     ],
     [
-      { "degree": 3, "duration": 0.5 },
-      { "degree": 3, "duration": 0.5 },
-      { "degree": 2, "duration": 1 }
+      { "degree": 1, "duration": 0.5, "lyric": "一" },
+      { "degree": 1, "duration": 0.5, "lyric": "闪" },
+      { "degree": 5, "duration": 0.5, "lyric": "一" },
+      { "degree": 5, "duration": 0.5, "lyric": "闪" }
     ],
     [
-      { "degree": 1, "duration": 0.5 },
-      { "degree": 1, "duration": 0.5 },
-      { "degree": 5, "duration": 0.5 },
-      { "degree": 5, "duration": 0.5 }
+      { "degree": 6, "duration": 0.5, "lyric": "亮" },
+      { "degree": 6, "duration": 0.5, "lyric": "晶" },
+      { "degree": 5, "duration": 1, "lyric": "晶" }
     ],
     [
-      { "degree": 6, "duration": 0.5 },
-      { "degree": 6, "duration": 0.5 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 4, "duration": 0.5, "lyric": "满" },
+      { "degree": 4, "duration": 0.5, "lyric": "天" },
+      { "degree": 3, "duration": 0.5, "lyric": "都" },
+      { "degree": 3, "duration": 0.5, "lyric": "是" }
     ],
     [
-      { "degree": 4, "duration": 0.5 },
-      { "degree": 4, "duration": 0.5 },
-      { "degree": 3, "duration": 0.5 },
-      { "degree": 3, "duration": 0.5 }
-    ],
-    [
-      { "degree": 2, "duration": 0.5 },
-      { "degree": 2, "duration": 0.5 },
-      { "degree": 1, "duration": 1 }
+      { "degree": 2, "duration": 0.5, "lyric": "小" },
+      { "degree": 2, "duration": 0.5, "lyric": "星" },
+      { "degree": 1, "duration": 1, "lyric": "星" }
     ]
   ],
   "tips": [

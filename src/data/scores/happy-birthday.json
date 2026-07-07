@@ -7,47 +7,47 @@
   "difficulty": 2,
   "measures": [
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 5, "duration": 1 },
-      { "degree": 6, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "祝" },
+      { "degree": 5, "duration": 1, "lyric": "你" },
+      { "degree": 6, "duration": 1, "lyric": "生" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 1, "octave": 1, "duration": 1 },
-      { "degree": 7, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "日" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "快" },
+      { "degree": 7, "duration": 1, "lyric": "乐" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 5, "duration": 1 },
-      { "degree": 6, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "祝" },
+      { "degree": 5, "duration": 1, "lyric": "你" },
+      { "degree": 6, "duration": 1, "lyric": "生" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 2, "octave": 1, "duration": 1 },
-      { "degree": 1, "octave": 1, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "日" },
+      { "degree": 2, "octave": 1, "duration": 1, "lyric": "快" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "乐" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 5, "duration": 1 },
-      { "degree": 5, "octave": 1, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "祝" },
+      { "degree": 5, "duration": 1, "lyric": "你" },
+      { "degree": 5, "octave": 1, "duration": 1, "lyric": "生" }
     ],
     [
-      { "degree": 3, "octave": 1, "duration": 1 },
-      { "degree": 1, "octave": 1, "duration": 1 },
-      { "degree": 7, "duration": 1 }
+      { "degree": 3, "octave": 1, "duration": 1, "lyric": "日" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "快" },
+      { "degree": 7, "duration": 1, "lyric": "乐" }
     ],
     [
-      { "degree": 6, "duration": 1.5, "dotted": true },
-      { "degree": 4, "octave": 1, "duration": 0.5 },
-      { "degree": 3, "octave": 1, "duration": 1 }
+      { "degree": 6, "duration": 1.5, "dotted": true, "lyric": "祝" },
+      { "degree": 4, "octave": 1, "duration": 0.5, "lyric": "你" },
+      { "degree": 3, "octave": 1, "duration": 1, "lyric": "生" }
     ],
     [
-      { "degree": 1, "octave": 1, "duration": 1 },
-      { "degree": 2, "octave": 1, "duration": 1 },
-      { "degree": 1, "octave": 1, "duration": 1 }
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "日" },
+      { "degree": 2, "octave": 1, "duration": 1, "lyric": "快" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "乐" }
     ],
     [
-      { "degree": 1, "octave": 1, "duration": 3 }
+      { "degree": 1, "octave": 1, "duration": 3, "lyric": "乐" }
     ]
   ],
   "tips": [

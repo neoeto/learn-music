@@ -1,10 +1,13 @@
 import type { Note } from '../../types/jianpu';
+import { getSolfege } from '../../utils/solfege';
 
 interface JianpuNoteProps {
   note: Note;
   x: number;
   y: number;
   beatWidth: number;
+  displayMode: 'solfege' | 'lyrics' | 'none';
+  isContinuation: boolean;
 }
 
 const NOTE_FONT_SIZE = 24;
@@ -14,6 +17,12 @@ const REDUCTION_LINE_Y_OFFSET = 18;
 const AUGMENTATION_LINE_LENGTH = 10;
 const AUGMENTATION_LINE_SPACING = 14;
 const DECORATION_STROKE = '#333';
+const LYRIC_FONT_SIZE = 14;
+const LYRIC_Y_OFFSET = 30;
+const LYRIC2_FONT_SIZE = 14;
+const LYRIC2_Y_OFFSET = 46;
+const SOLFEGE_FONT_SIZE = 12;
+const SOLFEGE_Y_OFFSET = 30;
 
 function getReductionLineCount(duration: number): number {
   if (duration >= 1) {
@@ -31,12 +40,29 @@ function getAugmentationLineCount(duration: number): number {
   return Math.max(0, Math.floor(duration - 1));
 }
 
-export function JianpuNote({ note, x, y, beatWidth }: JianpuNoteProps) {
+function getDisplayText(note: Note, displayMode: 'solfege' | 'lyrics'): string | null {
+  if (note.rest) {
+    return null;
+  }
+
+  if (displayMode === 'solfege') {
+    return getSolfege(note.degree);
+  }
+
+  return note.lyric ?? null;
+}
+
+export function JianpuNote({ note, x, y, beatWidth, displayMode, isContinuation }: JianpuNoteProps) {
   const width = note.duration * beatWidth;
   const centerX = x + width / 2;
   const noteText = note.rest ? '0' : String(note.degree);
   const reductionLineCount = getReductionLineCount(note.duration);
   const augmentationLineCount = getAugmentationLineCount(note.duration);
+
+  const showText = displayMode !== 'none' && !isContinuation;
+  const displayText = showText ? getDisplayText(note, displayMode) : null;
+  const fontSize = displayMode === 'solfege' ? SOLFEGE_FONT_SIZE : LYRIC_FONT_SIZE;
+  const textYOffset = displayMode === 'solfege' ? SOLFEGE_Y_OFFSET : LYRIC_Y_OFFSET;
 
   return (
     <g>
@@ -90,6 +116,34 @@ export function JianpuNote({ note, x, y, beatWidth }: JianpuNoteProps) {
       })}
 
       {note.dotted === true && <circle cx={centerX + TEXT_HALF_WIDTH + 8} cy={y} r={2.5} fill={DECORATION_STROKE} />}
+
+      {displayText && (
+        <text
+          x={centerX}
+          y={y + textYOffset}
+          fill={DECORATION_STROKE}
+          fontFamily="sans-serif"
+          fontSize={fontSize}
+          dominantBaseline="middle"
+          textAnchor="middle"
+        >
+          {displayText}
+        </text>
+      )}
+
+      {displayMode === 'lyrics' && note.lyric2 && !isContinuation && (
+        <text
+          x={centerX}
+          y={y + LYRIC2_Y_OFFSET}
+          fill={DECORATION_STROKE}
+          fontFamily="sans-serif"
+          fontSize={LYRIC2_FONT_SIZE}
+          dominantBaseline="middle"
+          textAnchor="middle"
+        >
+          {note.lyric2}
+        </text>
+      )}
     </g>
   );
 }

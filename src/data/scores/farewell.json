@@ -7,52 +7,52 @@
   "difficulty": 2,
   "measures": [
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 4, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 3, "duration": 1, "lyric": "长" },
+      { "degree": 3, "duration": 1, "lyric": "亭" },
+      { "degree": 4, "duration": 1, "lyric": "外" },
+      { "degree": 5, "duration": 1, "lyric": "古" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 4, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 1, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "道" },
+      { "degree": 4, "duration": 1, "lyric": "边" },
+      { "degree": 3, "duration": 1, "lyric": "芳" },
+      { "degree": 1, "duration": 1, "lyric": "草" }
     ],
     [
-      { "degree": 2, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 4, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 2, "duration": 1, "lyric": "碧" },
+      { "degree": 3, "duration": 1, "lyric": "连" },
+      { "degree": 4, "duration": 1, "lyric": "天" },
+      { "degree": 5, "duration": 1, "lyric": "晚" }
     ],
     [
-      { "degree": 5, "duration": 1.5, "dotted": true },
-      { "degree": 3, "duration": 0.5 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 1, "duration": 1 }
+      { "degree": 5, "duration": 1.5, "dotted": true, "lyric": "风" },
+      { "degree": 3, "duration": 0.5, "lyric": "拂" },
+      { "degree": 2, "duration": 1, "lyric": "柳" },
+      { "degree": 1, "duration": 1, "lyric": "笛" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 1, "duration": 1 }
+      { "degree": 5, "duration": 1, "lyric": "声" },
+      { "degree": 3, "duration": 1, "lyric": "残" },
+      { "degree": 2, "duration": 1, "lyric": "夕" },
+      { "degree": 1, "duration": 1, "lyric": "阳" }
     ],
     [
-      { "degree": 6, "duration": 1 },
-      { "degree": 5, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 6, "duration": 1, "lyric": "山" },
+      { "degree": 5, "duration": 1, "lyric": "外" },
+      { "degree": 3, "duration": 1, "lyric": "山" },
+      { "degree": 5, "duration": 1, "lyric": "天" }
     ],
     [
-      { "degree": 6, "duration": 1 },
-      { "degree": 5, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 1, "duration": 1 }
+      { "degree": 6, "duration": 1, "lyric": "之" },
+      { "degree": 5, "duration": 1, "lyric": "涯" },
+      { "degree": 3, "duration": 1, "lyric": "地" },
+      { "degree": 1, "duration": 1, "lyric": "之" }
     ],
     [
-      { "degree": 5, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 5, "duration": 0.5 },
-      { "degree": 6, "duration": 0.5 },
+      { "degree": 5, "duration": 1, "lyric": "角" },
+      { "degree": 3, "duration": 1, "lyric": "知" },
+      { "degree": 5, "duration": 0.5, "lyric": "交" },
+      { "degree": 6, "duration": 0.5, "lyric": "半" },
       { "degree": 1, "duration": 1 }
     ]
   ],

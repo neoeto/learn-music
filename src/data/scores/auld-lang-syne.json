@@ -10,51 +10,51 @@
   "difficulty": 2,
   "measures": [
     [
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 1, "duration": 1, "lyric": "怎" },
+      { "degree": 1, "duration": 1, "lyric": "能" },
+      { "degree": 1, "duration": 1, "lyric": "忘" },
+      { "degree": 5, "duration": 1, "lyric": "记" }
     ],
     [
-      { "degree": 2, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 2, "duration": 1 },
+      { "degree": 2, "duration": 1, "lyric": "旧" },
+      { "degree": 1, "duration": 1, "lyric": "日" },
+      { "degree": 2, "duration": 1, "lyric": "朋" },
       { "degree": 1, "duration": 1, "rest": true }
     ],
     [
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 1, "duration": 1, "lyric": "友" },
+      { "degree": 1, "duration": 1, "lyric": "心" },
+      { "degree": 1, "duration": 1, "lyric": "中" },
+      { "degree": 5, "duration": 1, "lyric": "能" }
     ],
     [
-      { "degree": 2, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
+      { "degree": 2, "duration": 1, "lyric": "不" },
+      { "degree": 1, "duration": 1, "lyric": "怀" },
+      { "degree": 1, "duration": 1, "lyric": "念" },
       { "degree": 1, "duration": 1, "rest": true }
     ],
     [
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 1, "duration": 1, "lyric": "旧" },
+      { "degree": 1, "duration": 1, "lyric": "日" },
+      { "degree": 1, "duration": 1, "lyric": "朋" },
+      { "degree": 5, "duration": 1, "lyric": "友" }
     ],
     [
-      { "degree": 2, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 5, "duration": 1 }
+      { "degree": 2, "duration": 1, "lyric": "岂" },
+      { "degree": 1, "duration": 1, "lyric": "能" },
+      { "degree": 2, "duration": 1, "lyric": "相" },
+      { "degree": 5, "duration": 1, "lyric": "忘" }
     ],
     [
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 5, "octave": 1, "duration": 1 }
+      { "degree": 1, "duration": 1, "lyric": "友" },
+      { "degree": 1, "duration": 1, "lyric": "谊" },
+      { "degree": 1, "duration": 1, "lyric": "地" },
+      { "degree": 5, "octave": 1, "duration": 1, "lyric": "久" }
     ],
     [
-      { "degree": 3, "octave": 1, "duration": 1 },
-      { "degree": 2, "octave": 1, "duration": 1 },
-      { "degree": 1, "octave": 1, "duration": 1 },
+      { "degree": 3, "octave": 1, "duration": 1, "lyric": "天" },
+      { "degree": 2, "octave": 1, "duration": 1, "lyric": "长" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "友" },
       { "degree": 1, "duration": 1, "rest": true }
     ]
   ],

@@ -10,46 +10,46 @@
   "difficulty": 1,
   "measures": [
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 2, "duration": 1 }
+      { "degree": 3, "duration": 1, "lyric": "玛" },
+      { "degree": 2, "duration": 1, "lyric": "丽" },
+      { "degree": 1, "duration": 1, "lyric": "有" },
+      { "degree": 2, "duration": 1, "lyric": "只" }
     ],
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 },
+      { "degree": 3, "duration": 1, "lyric": "小" },
+      { "degree": 3, "duration": 1, "lyric": "羊" },
+      { "degree": 3, "duration": 1, "lyric": "羔" },
       { "degree": 1, "duration": 1, "rest": true }
     ],
     [
-      { "degree": 2, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 2, "duration": 1 },
+      { "degree": 2, "duration": 1, "lyric": "小" },
+      { "degree": 2, "duration": 1, "lyric": "羊" },
+      { "degree": 2, "duration": 1, "lyric": "羔" },
       { "degree": 1, "duration": 1, "rest": true }
     ],
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 5, "duration": 1 },
-      { "degree": 5, "duration": 1 },
+      { "degree": 3, "duration": 1, "lyric": "小" },
+      { "degree": 5, "duration": 1, "lyric": "羊" },
+      { "degree": 5, "duration": 1, "lyric": "羔" },
       { "degree": 1, "duration": 1, "rest": true }
     ],
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 1, "duration": 1 },
-      { "degree": 2, "duration": 1 }
+      { "degree": 3, "duration": 1, "lyric": "玛" },
+      { "degree": 2, "duration": 1, "lyric": "丽" },
+      { "degree": 1, "duration": 1, "lyric": "有" },
+      { "degree": 2, "duration": 1, "lyric": "只" }
     ],
     [
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 3, "duration": 1 }
+      { "degree": 3, "duration": 1, "lyric": "小" },
+      { "degree": 3, "duration": 1, "lyric": "羊" },
+      { "degree": 3, "duration": 1, "lyric": "羔" },
+      { "degree": 3, "duration": 1, "lyric": "小" }
     ],
     [
-      { "degree": 2, "duration": 1 },
-      { "degree": 2, "duration": 1 },
-      { "degree": 3, "duration": 1 },
-      { "degree": 2, "duration": 1 }
+      { "degree": 2, "duration": 1, "lyric": "羊" },
+      { "degree": 2, "duration": 1, "lyric": "羔" },
+      { "degree": 3, "duration": 1, "lyric": "小" },
+      { "degree": 2, "duration": 1, "lyric": "羊" }
     ],
     [
       { "degree": 1, "duration": 1 },
