@@ -3,6 +3,7 @@ import type { JianpuScore } from '../types/jianpu';
 import { JianpuRenderer } from './Jianpu';
 import { ScoreHeader } from './ScoreHeader';
 import { Tips } from './Tips';
+import { usePlayback } from '../hooks/usePlayback';
 
 interface MainContentProps {
   score: JianpuScore;
@@ -18,6 +19,7 @@ const MODE_LABELS: Record<DisplayMode, string> = {
 
 export function MainContent({ score }: MainContentProps) {
   const [displayMode, setDisplayMode] = useState<DisplayMode>('none');
+  const { isPlaying, play, stop, activeNoteIndex } = usePlayback(score);
 
   return (
     <main
@@ -30,7 +32,7 @@ export function MainContent({ score }: MainContentProps) {
     >
       <div style={{ backgroundColor: '#fff', borderRadius: 12, padding: 16 }}>
         <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between' }}>
-          <ScoreHeader score={score} />
+          <ScoreHeader score={score} isPlaying={isPlaying} onPlay={play} onStop={stop} />
           <div style={{ display: 'flex', gap: 0, borderRadius: 8, border: '1px solid #ddd', overflow: 'hidden', flexShrink: 0, marginTop: 4 }}>
             {(Object.keys(MODE_LABELS) as DisplayMode[]).map((mode) => (
               <button
@@ -52,7 +54,7 @@ export function MainContent({ score }: MainContentProps) {
             ))}
           </div>
         </div>
-        <JianpuRenderer score={score} displayMode={displayMode} />
+        <JianpuRenderer score={score} displayMode={displayMode} activeNoteIndex={activeNoteIndex} />
         <Tips tips={score.tips} />
       </div>
     </main>

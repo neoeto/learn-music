@@ -1,14 +1,18 @@
 import type { JianpuScore } from '../types/jianpu';
+import { PlayButton } from './PlayButton';
 
 interface ScoreHeaderProps {
   score: JianpuScore;
+  isPlaying: boolean;
+  onPlay: () => void;
+  onStop: () => void;
 }
 
 function getDifficultyStars(difficulty: JianpuScore['difficulty']) {
   return '★'.repeat(difficulty) + '☆'.repeat(3 - difficulty);
 }
 
-export function ScoreHeader({ score }: ScoreHeaderProps) {
+export function ScoreHeader({ score, isPlaying, onPlay, onStop }: ScoreHeaderProps) {
   return (
     <header
       style={{
@@ -17,7 +21,10 @@ export function ScoreHeader({ score }: ScoreHeaderProps) {
         marginBottom: 24,
       }}
     >
-      <h2 style={{ fontSize: 28, fontWeight: 700, color: '#222', marginBottom: 12 }}>{score.title}</h2>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 12 }}>
+        <h2 style={{ fontSize: 28, fontWeight: 700, color: '#222', margin: 0 }}>{score.title}</h2>
+        <PlayButton isPlaying={isPlaying} onPlay={onPlay} onStop={onStop} />
+      </div>
       <div style={{ display: 'flex', gap: 16, alignItems: 'center', color: '#666', fontSize: 15 }}>
         <span>
           {score.timeSignature.beats}/{score.timeSignature.beatType} 拍
