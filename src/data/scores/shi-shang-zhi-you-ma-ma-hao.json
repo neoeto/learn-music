@@ -1,0 +1,59 @@
+{
+  "id": "shi-shang-zhi-you-ma-ma-hao",
+  "title": "世上只有妈妈好",
+  "key": "D",
+  "timeSignature": {
+    "beats": 4,
+    "beatType": 4
+  },
+  "tempo": 72,
+  "difficulty": 1,
+  "measures": [
+    [
+      { "degree": 6, "duration": 1, "lyric": "世" },
+      { "degree": 5, "duration": 1, "lyric": "上" },
+      { "degree": 3, "duration": 1, "lyric": "只" },
+      { "degree": 5, "duration": 1, "lyric": "有" }
+    ],
+    [
+      { "degree": 6, "duration": 1, "lyric": "妈" },
+      { "degree": 5, "duration": 3, "lyric": "妈" }
+    ],
+    [
+      { "degree": 3, "duration": 1, "lyric": "有" },
+      { "degree": 5, "duration": 1, "lyric": "妈" },
+      { "degree": 6, "duration": 1, "lyric": "的" },
+      { "degree": 5, "duration": 1, "lyric": "孩" }
+    ],
+    [
+      { "degree": 3, "duration": 1, "lyric": "子" },
+      { "degree": 2, "duration": 1, "lyric": "像" },
+      { "degree": 1, "duration": 2, "lyric": "块" }
+    ],
+    [
+      { "degree": 6, "duration": 0.5, "lyric": "投" },
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 6, "duration": 0.5, "lyric": "进" },
+      { "degree": 1, "octave": 1, "duration": 0.5 },
+      { "degree": 6, "duration": 1, "lyric": "妈" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "妈" }
+    ],
+    [
+      { "degree": 6, "duration": 1, "lyric": "的" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "怀" },
+      { "degree": 6, "duration": 2, "lyric": "抱" }
+    ],
+    [
+      { "degree": 5, "duration": 1, "lyric": "幸" },
+      { "degree": 6, "duration": 1, "lyric": "福" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "享" },
+      { "degree": 5, "duration": 1, "lyric": "不" }
+    ],
+    [
+      { "degree": 6, "duration": 4, "lyric": "了" }
+    ]
+  ],
+  "tips": [
+    "感人的旋律，注意 6-5-3-5 的流畅连接，高音 1̇ 不要冲得太猛。"
+  ]
+}

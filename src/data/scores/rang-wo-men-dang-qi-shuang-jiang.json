@@ -1,0 +1,111 @@
+{
+  "id": "rang-wo-men-dang-qi-shuang-jiang",
+  "title": "让我们荡起双桨",
+  "key": "D",
+  "timeSignature": {
+    "beats": 2,
+    "beatType": 4
+  },
+  "tempo": 72,
+  "difficulty": 2,
+  "measures": [
+    [
+      { "degree": 6, "duration": 0.5, "lyric": "让" },
+      { "degree": 6, "duration": 0.5, "lyric": "我" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "们" },
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "荡" }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "起" },
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "双" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "桨" }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "小" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "船" },
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "儿" },
+      { "degree": 6, "duration": 0.5, "lyric": "推" }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "开" },
+      { "degree": 6, "duration": 0.5, "lyric": "波" },
+      { "degree": 5, "duration": 1, "lyric": "浪" }
+    ],
+    [
+      { "degree": 3, "duration": 1, "lyric": "海" },
+      { "degree": 5, "duration": 1, "lyric": "面" }
+    ],
+    [
+      { "degree": 5, "duration": 0.5, "lyric": "倒" },
+      { "degree": 6, "duration": 0.5, "lyric": "映" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "着" }
+    ],
+    [
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "美" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "丽" },
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "的" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "白" }
+    ],
+    [
+      { "degree": 6, "duration": 1, "lyric": "塔" },
+      { "degree": 1, "duration": 1, "lyric": "四" }
+    ],
+    [
+      { "degree": 2, "duration": 0.5, "lyric": "周" },
+      { "degree": 2, "duration": 0.5, "lyric": "环" },
+      { "degree": 3, "duration": 0.5, "lyric": "绕" },
+      { "degree": 2, "duration": 0.5, "lyric": "着" }
+    ],
+    [
+      { "degree": 3, "duration": 0.5, "lyric": "绿" },
+      { "degree": 5, "duration": 0.5, "lyric": "树" },
+      { "degree": 6, "duration": 1, "lyric": "红" }
+    ],
+    [
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "墙" },
+      { "degree": 6, "duration": 0.5 },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "小" }
+    ],
+    [
+      { "degree": 2, "octave": 1, "duration": 1, "lyric": "船" },
+      { "degree": 1, "octave": 1, "duration": 1, "lyric": "儿" }
+    ],
+    [
+      { "degree": 6, "duration": 0.5, "lyric": "轻" },
+      { "degree": 5, "duration": 0.5, "lyric": "轻" },
+      { "degree": 3, "duration": 1, "lyric": "飘" }
+    ],
+    [
+      { "degree": 2, "duration": 0.5, "lyric": "荡" },
+      { "degree": 1, "duration": 0.5, "lyric": "漾" },
+      { "degree": 6, "duration": 0.5, "lyric": "在" },
+      { "degree": 5, "duration": 0.5, "lyric": "水" }
+    ],
+    [
+      { "degree": 3, "duration": 1, "lyric": "面" },
+      { "degree": 2, "duration": 1, "lyric": "上" }
+    ],
+    [
+      { "degree": 1, "duration": 0.5, "lyric": "迎" },
+      { "degree": 2, "duration": 0.5, "lyric": "面" },
+      { "degree": 6, "duration": 0.5, "lyric": "吹" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "来" }
+    ],
+    [
+      { "degree": 6, "duration": 1, "lyric": "了" },
+      { "degree": 5, "duration": 1, "lyric": "凉" }
+    ],
+    [
+      { "degree": 6, "duration": 0.5, "lyric": "爽" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "的" },
+      { "degree": 6, "duration": 1, "lyric": "风" }
+    ],
+    [
+      { "degree": 1, "duration": 0.5 },
+      { "degree": 1, "duration": 1.5, "dotted": true }
+    ]
+  ],
+  "tips": [
+    "这首经典歌曲旋律跨度大，注意高音区（1̇、2̇、3̇）的稳定发声，练习时先慢速。"
+  ]
+}

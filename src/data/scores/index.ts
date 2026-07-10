@@ -10,6 +10,13 @@ import farewellScore from './farewell.json';
 import happyBirthdayScore from './happy-birthday.json';
 import kangdingScore from './kangding-love-song.json';
 import liangzhuScore from './liangzhu.json';
+import liangZhiLaoHuScore from './liang-zhi-lao-hu.json';
+import longDeChuanRenScore from './long-de-chuan-ren.json';
+import xiaoYanZiScore from './xiao-yan-zi.json';
+import shiShangScore from './shi-shang-zhi-you-ma-ma-hao.json';
+import xiaoCaoScore from './xiao-cao.json';
+import woNiuScore from './wo-niu-yu-huang-li-niao.json';
+import rangWomenScore from './rang-wo-men-dang-qi-shuang-jiang.json';
 
 type RawScore = Omit<JianpuScore, 'measures'> & {
   measures: JianpuScore['measures'][number]['notes'][];
@@ -33,6 +40,13 @@ export { default as farewell } from './farewell.json';
 export { default as happyBirthday } from './happy-birthday.json';
 export { default as kangding } from './kangding-love-song.json';
 export { default as liangzhu } from './liangzhu.json';
+export { default as liangZhiLaoHu } from './liang-zhi-lao-hu.json';
+export { default as longDeChuanRen } from './long-de-chuan-ren.json';
+export { default as xiaoYanZi } from './xiao-yan-zi.json';
+export { default as shiShang } from './shi-shang-zhi-you-ma-ma-hao.json';
+export { default as xiaoCao } from './xiao-cao.json';
+export { default as woNiu } from './wo-niu-yu-huang-li-niao.json';
+export { default as rangWomen } from './rang-wo-men-dang-qi-shuang-jiang.json';
 
 export const scores: JianpuScore[] = [
   twinkleScore,
@@ -46,6 +60,13 @@ export const scores: JianpuScore[] = [
   happyBirthdayScore,
   kangdingScore,
   liangzhuScore,
+  liangZhiLaoHuScore,
+  longDeChuanRenScore,
+  xiaoYanZiScore,
+  shiShangScore,
+  xiaoCaoScore,
+  woNiuScore,
+  rangWomenScore,
 ].map((score) => normalizeScore(score as RawScore));
 
 export default scores;

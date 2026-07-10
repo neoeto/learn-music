@@ -1,0 +1,64 @@
+{
+  "id": "liang-zhi-lao-hu",
+  "title": "两只老虎",
+  "key": "D",
+  "timeSignature": {
+    "beats": 4,
+    "beatType": 4
+  },
+  "tempo": 90,
+  "difficulty": 1,
+  "measures": [
+    [
+      { "degree": 1, "duration": 1, "lyric": "两" },
+      { "degree": 2, "duration": 1, "lyric": "只" },
+      { "degree": 3, "duration": 1, "lyric": "老" },
+      { "degree": 1, "duration": 1, "lyric": "虎" }
+    ],
+    [
+      { "degree": 1, "duration": 1, "lyric": "两" },
+      { "degree": 2, "duration": 1, "lyric": "只" },
+      { "degree": 3, "duration": 1, "lyric": "老" },
+      { "degree": 1, "duration": 1, "lyric": "虎" }
+    ],
+    [
+      { "degree": 3, "duration": 1, "lyric": "跑" },
+      { "degree": 4, "duration": 1, "lyric": "得" },
+      { "degree": 5, "duration": 2, "lyric": "快" }
+    ],
+    [
+      { "degree": 3, "duration": 1, "lyric": "跑" },
+      { "degree": 4, "duration": 1, "lyric": "得" },
+      { "degree": 5, "duration": 2, "lyric": "快" }
+    ],
+    [
+      { "degree": 5, "duration": 0.5, "lyric": "一" },
+      { "degree": 6, "duration": 0.5, "lyric": "只" },
+      { "degree": 5, "duration": 0.5, "lyric": "没" },
+      { "degree": 4, "duration": 0.5, "lyric": "有" },
+      { "degree": 3, "duration": 1, "lyric": "眼" },
+      { "degree": 1, "duration": 1, "lyric": "睛" }
+    ],
+    [
+      { "degree": 5, "duration": 0.5, "lyric": "一" },
+      { "degree": 6, "duration": 0.5, "lyric": "只" },
+      { "degree": 5, "duration": 0.5, "lyric": "没" },
+      { "degree": 4, "duration": 0.5, "lyric": "有" },
+      { "degree": 3, "duration": 1, "lyric": "尾" },
+      { "degree": 1, "duration": 1, "lyric": "巴" }
+    ],
+    [
+      { "degree": 1, "duration": 1, "lyric": "真" },
+      { "degree": 5, "duration": 1, "lyric": "奇" },
+      { "degree": 1, "duration": 2, "lyric": "怪" }
+    ],
+    [
+      { "degree": 1, "duration": 1, "lyric": "真" },
+      { "degree": 5, "duration": 1, "lyric": "奇" },
+      { "degree": 1, "duration": 2, "lyric": "怪" }
+    ]
+  ],
+  "tips": [
+    "注意 1-2-3-1 的指法循环，先分别练上行和下行，再完整连接。"
+  ]
+}

@@ -12,11 +12,11 @@
     [
       { "degree": 3, "duration": 0.5, "lyric": "好" },
       { "degree": 3, "duration": 0.5, "lyric": "一" },
-      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "朵" },
-      { "degree": 6, "octave": 1, "duration": 0.5, "lyric": "美" }
+      { "degree": 5, "duration": 0.5, "lyric": "朵" },
+      { "degree": 6, "duration": 0.5, "lyric": "美" }
     ],
     [
-      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "丽" },
+      { "degree": 5, "duration": 0.5, "lyric": "丽" },
       { "degree": 3, "duration": 0.5, "lyric": "的" },
       { "degree": 2, "duration": 0.5, "lyric": "茉" },
       { "degree": 3, "duration": 0.5, "lyric": "莉" }
@@ -34,46 +34,45 @@
     ],
     [
       { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "茉" },
-      { "degree": 1, "duration": 0.5, "rest": true },
-      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "莉" },
-      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "花" }
-    ],
-    [
-      { "degree": 5, "octave": 1, "duration": 1.0, "lyric": "好" },
-      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "一" },
-      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "朵" }
-    ],
-    [
-      { "degree": 6, "octave": 1, "duration": 0.5, "lyric": "美" },
-      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "丽" },
-      { "degree": 3, "duration": 0.5, "lyric": "的" },
-      { "degree": 5, "duration": 0.5, "lyric": "茉" }
-    ],
-    [
-      { "degree": 2, "duration": 0.5, "lyric": "莉" },
-      { "degree": 3, "duration": 0.5, "lyric": "花" },
-      { "degree": 2, "duration": 0.5, "lyric": "好" },
-      { "degree": 1, "duration": 0.5, "lyric": "朵" }
-    ],
-    [
-      { "degree": 6, "duration": 0.5, "lyric": "美" },
-      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "丽" },
-      { "degree": 5, "octave": 1, "duration": 1.0, "lyric": "的" }
-    ],
-    [
-      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "茉" },
-      { "degree": 1, "duration": 0.5, "rest": true },
       { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "莉" },
-      { "degree": 6, "octave": 1, "duration": 0.5, "lyric": "花" }
+      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "花" },
+      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "好" }
+    ],
+    [
+      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "一" },
+      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "朵" },
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "美" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "丽" }
+    ],
+    [
+      { "degree": 6, "octave": 1, "duration": 0.5, "lyric": "的" },
+      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "茉" },
+      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "莉" },
+      { "degree": 5, "octave": 1, "duration": 0.5, "lyric": "花" }
+    ],
+    [
+      { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "好" },
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "一" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "朵" },
+      { "degree": 6, "duration": 0.5, "lyric": "美" }
+    ],
+    [
+      { "degree": 1, "duration": 1.0, "lyric": "丽" },
+      { "degree": 5, "duration": 1.0, "lyric": "的" }
+    ],
+    [
+      { "degree": 3, "duration": 1.0, "lyric": "茉" },
+      { "degree": 5, "duration": 0.5, "lyric": "莉" },
+      { "degree": 6, "duration": 0.5, "lyric": "花" }
     ],
     [
       { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "好" },
       { "degree": 3, "octave": 1, "duration": 0.5, "lyric": "一" },
-      { "degree": 2, "octave": 1, "duration": 1.0, "lyric": "朵" }
+      { "degree": 2, "octave": 1, "duration": 0.5, "lyric": "朵" },
+      { "degree": 1, "octave": 1, "duration": 0.5, "lyric": "美" }
     ],
     [
-      { "degree": 1, "octave": 1, "duration": 1.0, "lyric": "美" },
-      { "degree": 1, "duration": 1.0, "rest": true }
+      { "degree": 1, "octave": 1, "duration": 2.0, "lyric": "丽" }
     ]
   ],
   "tips": [
